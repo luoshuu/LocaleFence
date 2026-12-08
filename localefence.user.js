@@ -3,13 +3,13 @@
 // @namespace    https://github.com/ssupt/LocaleFence
 // @version      1.3.0
 // @description  See X account countries, hide matching posts, and optionally block matching accounts
-// @author       ssupt
+// @author       luoshuu
 // @license      GPL-3.0-only
 // @homepageURL  https://greasyfork.org/en/scripts/585483-localefence-for-x
-// @source       https://github.com/ssupt/LocaleFence
-// @supportURL   https://github.com/ssupt/LocaleFence/issues
-// @updateURL    https://raw.githubusercontent.com/ssupt/LocaleFence/main/localefence.user.js
-// @downloadURL  https://raw.githubusercontent.com/ssupt/LocaleFence/main/localefence.user.js
+// @source       https://github.com/luoshuu/LocaleFence
+// @supportURL   https://github.com/luoshuu/LocaleFence/issues
+// @updateURL    https://raw.githubusercontent.com/luoshuu/LocaleFence/main/localefence.user.js
+// @downloadURL  https://raw.githubusercontent.com/luoshuu/LocaleFence/main/localefence.user.js
 // @match        https://x.com/*
 // @run-at       document-start
 // @grant        none

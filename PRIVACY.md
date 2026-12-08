@@ -31,4 +31,4 @@ The cache, lookup queue, and block history can be cleared separately. **Settings
 
 LocaleFence never asks for an X password. It relies on the active X browser session and on X's private web interfaces, which can change without notice. Account-location metadata may be missing or inaccurate and should not be treated as a person's verified nationality or physical location. The same applies to the **Connected via** store region, which can lag behind or differ from where an account currently connects, and to X's location warning, which reports possible inaccuracy without establishing VPN or proxy use.
 
-Questions or privacy requests can be filed through the [LocaleFence issue tracker](https://github.com/ssupt/LocaleFence/issues).
+Questions or privacy requests can be filed through the [LocaleFence issue tracker](https://github.com/luoshuu/LocaleFence/issues).
